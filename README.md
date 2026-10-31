@@ -8,7 +8,7 @@
 
 - calendar
 - time
-- weather 
+- weather
 - weather forecast.
 
 ## Release

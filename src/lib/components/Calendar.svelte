@@ -52,7 +52,8 @@
   }
 
   function isFullDayEvent(event) {
-    return event.duration.days > 0;
+    const duration = event.duration;
+    return duration.days > 0 || duration.weeks > 0;
   }
 
   function relativeTime(startTimeInMs, nowTimeInMs) {
