@@ -96,7 +96,7 @@
       const startTimeInMsOnlyDate = startOfDayAsTimeInMs(startTimeInMs);
       const nowTimeInMsOnlyDate = startOfDayAsTimeInMs(nowTimeInMs);
       const diffInMs = startTimeInMsOnlyDate - nowTimeInMsOnlyDate;
-      if (diffInMs <= TWO_DAY_IN_MS) {
+      if (diffInMs > 0 && diffInMs <= TWO_DAY_IN_MS) {
         const days = diffInMs / ONE_DAY_IN_MS;
         return capitalizeFirstLetter(RELATIVE_TIME_FORMAT_AUTO.format(days, RELATIVE_TIME_FORMAT_DAY_UNIT));
       }
