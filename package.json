@@ -10,28 +10,28 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "7.2.0",
-    "@tauri-apps/api": "2.10.1",
-    "@tauri-apps/plugin-fs": "2.5.0",
-    "@tauri-apps/plugin-http": "2.5.8",
+    "@fortawesome/fontawesome-free": "7.3.1",
+    "@tauri-apps/api": "2.12.4",
+    "@tauri-apps/plugin-fs": "2.7.1",
+    "@tauri-apps/plugin-http": "2.8.3",
     "ical.js": "2.2.1",
     "roboto-fontface": "0.10.0",
     "weathericons": "2.1.0"
   },
   "devDependencies": {
-    "@eslint/compat": "2.0.5",
+    "@eslint/compat": "2.1.1",
     "@eslint/js": "10.0.1",
-    "@sveltejs/vite-plugin-svelte": "7.0.0",
-    "@tauri-apps/cli": "2.10.1",
-    "@types/node": "24",
-    "eslint": "10.2.1",
+    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@tauri-apps/cli": "2.11.4",
+    "@types/node": "26.6.6",
+    "eslint": "10.14.0",
     "eslint-config-prettier": "10.1.8",
-    "eslint-plugin-prettier": "5.5.5",
-    "eslint-plugin-svelte": "3.17.0",
-    "globals": "17.5.0",
-    "prettier": "3.8.3",
-    "prettier-plugin-svelte": "3.5.1",
-    "svelte": "5.55.4",
-    "vite": "8.0.8"
+    "eslint-plugin-prettier": "5.5.7",
+    "eslint-plugin-svelte": "3.23.1",
+    "globals": "17.13.0",
+    "prettier": "3.9.10",
+    "prettier-plugin-svelte": "4.1.1",
+    "svelte": "5.57.3",
+    "vite": "8.3.5"
   }
 }
