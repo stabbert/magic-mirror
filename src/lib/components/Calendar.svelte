@@ -121,7 +121,7 @@
       const relativeTimeInMinutesWithoutSuffix = relativeTimeInMinutes.substring(
         relativeTimeInMinutes.indexOf(' ') + 1,
       );
-      return 'Noch ' + relativeTimeInMinutesWithoutSuffix;
+      return 'Noch ' + relativeTimeInMinutesWithoutSuffix.replace("Tagen", "Tage");
     } else {
       return capitalizeFirstLetter(relativeTime(endTimeInMs, nowTimeInMs));
     }
